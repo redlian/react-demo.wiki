@@ -6,7 +6,7 @@ node.js (v18.13.0)
 
 vscode (1.75.1) 441438abd1ac652551dbe4d408dfcec8a499b8bf x64
 
-# react 
+# React tutorial
 
 [tutorial](https://zh-hant.reactjs.org/docs/add-react-to-a-website.html)
 
@@ -17,7 +17,7 @@ $create-react-app ${preject name}
 $npm start
 ```
 
-# run
+# Build & Run
 
 ```bash=
 npm run build
